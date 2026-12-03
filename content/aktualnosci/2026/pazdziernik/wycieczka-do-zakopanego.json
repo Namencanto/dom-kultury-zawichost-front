@@ -2,21 +2,26 @@
   "title": "Wycieczka do Zakopanego",
   "eventDate": "2026-10-18T10:00",
   "publishDate": "2026-10-18",
-  "thumbnail": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1795450556348-2.jpeg",
+  "thumbnail": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1796281843023-1.jpeg",
   "content": [
     {
       "type": "image",
-      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1795450556325-0.jpeg",
+      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1796281843020-0.jpeg",
       "alt": "Inline image"
     },
     {
       "type": "image",
-      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1795450556345-1.jpeg",
+      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1796281843023-1.jpeg",
       "alt": "Inline image"
     },
     {
       "type": "image",
-      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1795450556348-2.jpeg",
+      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1796281843034-2.jpeg",
+      "alt": "Inline image"
+    },
+    {
+      "type": "image",
+      "src": "/images/2026/pazdziernik/wycieczka-do-zakopanego-1796281843037-3.jpeg",
       "alt": "Inline image"
     }
   ]
