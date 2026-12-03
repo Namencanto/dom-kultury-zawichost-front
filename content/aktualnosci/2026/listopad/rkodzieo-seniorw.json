@@ -1,0 +1,33 @@
+{
+  "title": "\"Rękodzieło Seniorów\"",
+  "eventDate": "2026-11-27T17:00",
+  "publishDate": "2026-11-27",
+  "thumbnail": "/images/2026/listopad/rkodzieo-seniorw-1796283023199-0.jpeg",
+  "content": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Wystawa Dziennego Domu Senior+ w Linowie"
+    },
+    {
+      "type": "image",
+      "src": "/images/2026/listopad/rkodzieo-seniorw-1796283023199-0.jpeg",
+      "alt": "Inline image"
+    },
+    {
+      "type": "image",
+      "src": "/images/2026/listopad/rkodzieo-seniorw-1796283023203-1.jpeg",
+      "alt": "Inline image"
+    },
+    {
+      "type": "image",
+      "src": "/images/2026/listopad/rkodzieo-seniorw-1796283023214-2.jpeg",
+      "alt": "Inline image"
+    },
+    {
+      "type": "image",
+      "src": "/images/2026/listopad/rkodzieo-seniorw-1796283023216-3.jpeg",
+      "alt": "Inline image"
+    }
+  ]
+}
